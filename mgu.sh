@@ -29,7 +29,7 @@ cat <<'ART'
   |____/ \____\___/ \____|_| \_\\___/|_| \_\\___/
 ART
 printf "${R}${W}${B}        i D R I V E   M G U   D I A G N O S T I C   S U I T E${R}\n"
-printf "${D}        v5.2.1 (build 8f3c2a1) · scocroro.org${R}\n"
+printf "${D}        SCOC RO · SIMULATED DEMO · NO VEHICLE CONNECTION${R}\n"
 printf "${D}  ════════════════════════════════════════════════════════════${R}\n"
 for m in core.crypto enet.bridge doip.stack uds.client ssh.transport fs.verify mgu.profile report.engine; do
   printf "  ${D}[%8s]${R} loading module ${C}%-14s${R} ${G}ok${R}\n" "$(printf '%d.%04d' $((RANDOM%3)) $((RANDOM%9999)))" "$m"; sleep 0.06
@@ -99,8 +99,8 @@ printf "${BG}"
 cat <<'BOX'
   ╔══════════════════════════════════════════════════════════╗
   ║                                                          ║
-  ║        ✔  MGU CHECK COMPLETE  ·  STATUS: ALL OK          ║
+  ║       DEMO COMPLETE  ·  NO REAL VEHICLE CHECKS RUN       ║
   ║                                                          ║
   ╚══════════════════════════════════════════════════════════╝
 BOX
-printf "${R}${D}  Checks: 8/8 · Warnings: 0 · Errors: 0 · Duration: %ss${R}\n\n" "$DUR.$((RANDOM%10))"
+printf "${R}${D}  Simulation steps: 8 · Real checks: 0 · Vehicle data: NONE · Duration: %ss${R}\n\n" "$DUR.$((RANDOM%10))"

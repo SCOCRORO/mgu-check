@@ -29,7 +29,7 @@ Write-Host @'
   |____/ \____\___/ \____|_| \_\\___/|_| \_\\___/
 '@ -ForegroundColor Green
 Write-Host "        i D R I V E   M G U   D I A G N O S T I C   S U I T E" -ForegroundColor White
-Write-Host "        v5.2.1 (build 8f3c2a1) - scocroro.org" -ForegroundColor DarkGray
+Write-Host "        SCOC RO - SIMULATED DEMO - NO VEHICLE CONNECTION" -ForegroundColor DarkGray
 Write-Host ("  " + ('=' * 60)) -ForegroundColor DarkGray
 foreach ($m in 'core.crypto','enet.bridge','doip.stack','uds.client','ssh.transport','fs.verify','mgu.profile','report.engine') {
   Write-Host -NoNewline ("  [{0,8}] loading module " -f ("{0}.{1:D4}" -f (Get-Random -Max 3), (Get-Random -Max 9999))) -ForegroundColor DarkGray
@@ -100,9 +100,9 @@ Write-Host ""
 Write-Host @'
   +==========================================================+
   |                                                          |
-  |        [OK]  MGU CHECK COMPLETE  -  STATUS: ALL OK       |
+  |      DEMO COMPLETE  -  NO REAL VEHICLE CHECKS RUN        |
   |                                                          |
   +==========================================================+
 '@ -ForegroundColor Green
-Write-Host "  Checks: 8/8 - Warnings: 0 - Errors: 0 - Duration: ${dur}s" -ForegroundColor DarkGray
+Write-Host "  Simulation steps: 8 - Real checks: 0 - Vehicle data: NONE - Duration: ${dur}s" -ForegroundColor DarkGray
 Write-Host ""
